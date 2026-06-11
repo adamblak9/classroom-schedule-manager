@@ -1,0 +1,12 @@
+asgiref==3.11.0
+charset-normalizer==3.4.4
+crispy-bootstrap4==2025.6
+Django==6.0
+django-crispy-forms==2.5
+pillow==12.0.0
+python-constraint==1.4.0
+python-dateutil==2.9.0.post0
+reportlab==4.4.6
+six==1.17.0
+sqlparse==0.5.5
+tzdata==2025.3
